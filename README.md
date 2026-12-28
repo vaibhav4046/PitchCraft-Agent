@@ -6,7 +6,6 @@
 
 **An AI agent that investigates a suspicious ticket listing or seller DM and returns an evidence-backed scam-risk verdict — grounded in MongoDB, reasoned by Gemini.**
 
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-frontend--nu--ochre.vercel.app-0d9488?style=for-the-badge)](https://frontend-nu-ochre-z41mw3z0l5.vercel.app)
 
 ![Gemini 2.5 Flash](https://img.shields.io/badge/Gemini-2.5_Flash-4285F4?logo=google)
 ![Google ADK](https://img.shields.io/badge/Google-Agent_Dev_Kit-34A853?logo=google)
